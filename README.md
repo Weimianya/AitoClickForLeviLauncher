@@ -26,10 +26,7 @@
 ## 安装
 
 1. 在 LeviLauncher 中选择任意要使用的 Minecraft 实例。
-2. 先删除旧版 `autoclick`，再导入：
-[`dist/autoclick-1.3-all-arm64-v8a.levipack`](dist/autoclick-1.3-all-arm64-v8a.levipack)
-3. 确认该实例已启用模组 `autoclick`，然后从这个实例启动游戏。
-4. 游戏版本不限；若设备不是 `arm64-v8a`（64 位 ARM），请不要强行导入。
+2.游戏版本不限；若设备不是 `arm64-v8a`（64 位 ARM），请不要强行导入。
 
 ## 在启动器里设置
 
