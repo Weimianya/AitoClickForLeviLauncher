@@ -1,0 +1,2 @@
+# AitoClickForLeviLauncher
+一款LeviLauncher插件，适用于安卓启动器
