@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "cps": 8,
+  "continuousLeft": true,
+  "continuousRight": true,
+  "useMouseInput": false,
+  "hudX": 24,
+  "hudY": 44,
+  "hudScale": 100
+}

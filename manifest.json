@@ -1,0 +1,17 @@
+{
+  "type": "preload-native",
+  "name": "autoclick",
+  "author": "autoclick",
+  "version": "1.3",
+  "description": "全版本连点器：自动攻击/自动使用两个独立开关；ON时文字与键面持续高亮（不再闪烁），且不会漏出白边；2×2文字按钮。",
+  "entry": "libautoclick.so",
+  "icon": "icon.png",
+  "minecraft_versions": [
+    "*"
+  ],
+  "overwrite_files": [
+    "icon.png",
+    "config/config.schema.json",
+    "resources/attack_bridge.dex"
+  ]
+}
